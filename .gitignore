@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Monitor runtime files
+logs/
+.monitor.pid
+logs/daemon.log
+.monitor-worktree/
+
+# Reports (pushed to monitoring-reports branch separately)
+reports/*/
+!reports/.gitkeep
+
+# Env
+.env
+.env.monitor
+.claude/
+
+# Secrets
+encrypt_secret.py
+".claude/" 
